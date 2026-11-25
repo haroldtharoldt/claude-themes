@@ -1,0 +1,11 @@
+{
+  "name": "claude-themes",
+  "owner": { "name": "Harold F. Thomas" },
+  "plugins": [
+    {
+      "name": "miami-synthwave-sunset",
+      "source": "./plugins/miami-synthwave-sunset",
+      "description": "An 80s neon-on-black look, with a sun that sets as the context window fills."
+    }
+  ]
+}

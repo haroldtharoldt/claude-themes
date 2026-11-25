@@ -1,0 +1,11 @@
+{
+  "name": "miami-synthwave-sunset",
+  "version": "0.1.0",
+  "description": "Miami Synthwave Sunset: an 80s neon-on-black look for Claude, with a sun that sets into a neon grid as the context window fills.",
+  "author": { "name": "Harold F. Thomas" },
+  "homepage": "https://github.com/haroldtharoldt/claude-themes",
+  "repository": "https://github.com/haroldtharoldt/claude-themes",
+  "license": "MIT",
+  "keywords": ["theme", "synthwave", "context-window"],
+  "types": "./types/index.d.ts"
+}
